@@ -4,7 +4,7 @@
 一款为折叠手机而设的轻量全屏 Android 浏览器，善用大内屏同时打开多个网页。
 A lightweight fullscreen Android browser for foldable phones, making the most of the large inner screen with multiple web pages at once.
 
-**最新版本 Latest version: v1.2** · Android 8.0+
+**最新版本 Latest version: v1.3** · Android 8.0+
 
 [繁體中文](#繁體中文) · [简体中文](#简体中文) · [English](#english)
 
@@ -16,8 +16,9 @@ A lightweight fullscreen Android browser for foldable phones, making the most of
 
 ## 繁體中文
 
-### v1.2 更新
-- 網頁最頂向下拉刷新：拉緊有提示，放手刷新嗰一頁；雙開／四開每頁各自刷新，可喺選單關閉。
+### v1.3 更新
+- 新增繁體中文／简体中文／English 三語介面（選單「🌐 語言」切換），桌面圖示名跟語言變：摺屏專用瀏覽器／折屏专用浏览器／Fold Browser（桌面名可能要等一陣先更新，個別啟動器位置可能重置）。
+- （v1.2）網頁最頂向下拉刷新：拉緊有提示，放手刷新嗰一頁；雙開／四開每頁各自刷新，可喺選單關閉。
 - 新增「❤️ 支持作者」：可自願捐贈（香港支付寶／微信支付），唔係購買、唔換取特權、功能唔鎖、唔捐照用齊。
 - （v1.1）改名「摺屏專用瀏覽器」、新圖示、適配所有摺疊手機、頁面黑暗模式、翻譯改進。
 
@@ -32,7 +33,7 @@ A lightweight fullscreen Android browser for foldable phones, making the most of
 - **網頁翻譯**：繁／简／英／日／韓。填咗自架 LibreTranslate 伺服器會優先用頁內翻譯，內容只經你自己部伺服器；冇填會先彈窗講明先問同意，先用 Google 全頁翻譯（見下面私隱說明）。
 
 ### 安裝
-1. 去 [Releases](../../releases) 下載最新 `FoldBrowser-v1.2.apk`。
+1. 去 [Releases](../../releases) 下載最新 `FoldBrowser-v1.3.apk`。
 2. 開啟 APK，允許「安裝未知應用程式」後安裝。
 3. 之後新版直接覆蓋安裝，唔使刪舊版，書籤同設定會保留。
 
@@ -47,8 +48,9 @@ A lightweight fullscreen Android browser for foldable phones, making the most of
 
 ## 简体中文
 
-### v1.2 更新
-- 网页最顶向下拉刷新：拉动时有提示，松手刷新该页；双开／四开每页各自刷新，可在菜单关闭。
+### v1.3 更新
+- 新增繁體中文／简体中文／English 三语界面（菜单「🌐 语言」切换），桌面图标名随语言变：摺屏專用瀏覽器／折屏专用浏览器／Fold Browser（桌面名可能需要稍等才更新，个别启动器位置可能重置）。
+- （v1.2）网页最顶向下拉刷新：拉动时有提示，松手刷新该页；双开／四开每页各自刷新，可在菜单关闭。
 - 新增「❤️ 支持作者」：可自愿捐赠（香港支付宝／微信支付），不是购买、不换取特权、功能不锁、不捐赠也可完整使用。
 - （v1.1）改名「折屏专用浏览器」、新图标、适配所有折叠手机、页面黑暗模式、翻译改进。
 
@@ -63,7 +65,7 @@ A lightweight fullscreen Android browser for foldable phones, making the most of
 - **网页翻译**：繁／简／英／日／韩。填写自架 LibreTranslate 服务器会优先用页内翻译，内容只经你自己的服务器；未填写会先弹窗说明并征求同意，才用 Google 全页翻译（见下方隐私说明）。
 
 ### 安装
-1. 到 [Releases](../../releases) 下载最新 `FoldBrowser-v1.2.apk`。
+1. 到 [Releases](../../releases) 下载最新 `FoldBrowser-v1.3.apk`。
 2. 打开 APK，允许「安装未知应用」后安装。
 3. 以后新版直接覆盖安装，无需删除旧版，书签和设置会保留。
 
@@ -78,7 +80,7 @@ A lightweight fullscreen Android browser for foldable phones, making the most of
 
 ## English
 
-### What's new in v1.2
+### What's new in v1.3
 - Pull-to-refresh at the top of a page, with pull/release indicators; each pane refreshes independently in split and quad views. Can be turned off in the menu.
 - New "❤️ Support the author" section: voluntary donation via Alipay HK / WeChat Pay. Not a purchase, no perks, no locked features.
 - (v1.1) Renamed to Fold Browser, new icon, support for all foldable phones, per-site page dark mode, improved translation flow.
@@ -94,7 +96,7 @@ A lightweight fullscreen Android browser for foldable phones, making the most of
 - **Web page translation**: Traditional/Simplified Chinese, English, Japanese, Korean. If you set your own LibreTranslate server, in-page translation uses it first and content only passes through your server; otherwise the app explains and asks for consent before using Google full-page translation (see privacy note below).
 
 ### Install
-1. Download the latest `FoldBrowser-v1.2.apk` from [Releases](../../releases).
+1. Download the latest `FoldBrowser-v1.3.apk` from [Releases](../../releases).
 2. Open the APK and allow "Install unknown apps".
 3. Future versions install over the old one; bookmarks and settings are kept.
 
