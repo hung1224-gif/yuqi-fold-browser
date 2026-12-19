@@ -92,6 +92,7 @@ A lightweight fullscreen Android browser for foldable phones, making the most of
 - Mist-blue light interface and two-finger navigation: two fingers right for back, left for forward, up for home; a single finger never triggers it. Two-finger pull down at the top of a page refreshes, pinch zoom cancels the gesture, and it can be turned off in the menu.
 
 ### What's new in v1.3
+- **Gesture navigation**: swipe right for back, left for forward, down to refresh (can be disabled).
 - Pull-to-refresh at the top of a page, with pull/release indicators; each pane refreshes independently in split and quad views. Can be turned off in the menu.
 - New "❤️ Support the author" section: voluntary donation via Alipay HK / WeChat Pay. Not a purchase, no perks, no locked features.
 - (v1.1) Renamed to Fold Browser, new icon, support for all foldable phones, per-site page dark mode, improved translation flow.
@@ -100,7 +101,7 @@ A lightweight fullscreen Android browser for foldable phones, making the most of
 - **Fullscreen browsing**: no permanent toolbar; each page has one small translucent floating button (draggable) that opens the menu, so the page gets the whole screen.
 - **Multiple pages**: single page, left/right split, top/bottom split, or quad view, each with a translucent page-number label.
 - **Foldable-aware**: detects cover vs inner screen from window size, not tied to a specific model. Fold while in multi-page view and the cover screen shows page 1; unfold to restore the layout.
-- **Gestures**: swipe left/right for back/forward (can be disabled); pull down at the top of a page to refresh.
+- **Two-finger gestures**: two fingers right for back, left for forward, up for home; a single finger never triggers them. Two-finger pull down at the top of a page refreshes (can be disabled).
 - **Ad filtering**: built-in ad/tracker domain blocking with a toggle and per-page blocked count. Not 100% — ads served from the site's own domain may get through.
 - **Page dark mode**: per-site toggle that is remembered, plus an all-sites default.
 - **Everyday browsing**: address/search, bookmarks, history, page overview, find in page, share, desktop mode, font size, incognito, JavaScript/image toggles, search engine choice, custom homepage, clear data, downloads, home-screen shortcuts, file upload, fullscreen video, long-press link menu.
