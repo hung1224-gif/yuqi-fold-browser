@@ -4,7 +4,7 @@
 一款为折叠手机而设的轻量全屏 Android 浏览器，善用大内屏同时打开多个网页。
 A lightweight fullscreen Android browser for foldable phones, making the most of the large inner screen with multiple web pages at once.
 
-**最新版本 Latest version: v1.3** · Android 8.0+
+**最新版本 Latest version: v4.7** · Android 8.0+
 
 [繁體中文](#繁體中文) · [简体中文](#简体中文) · [English](#english)
 
@@ -16,6 +16,11 @@ A lightweight fullscreen Android browser for foldable phones, making the most of
 
 ## 繁體中文
 
+### v4.7 更新
+- 介面改用霧藍清新淺色設計。
+- 雙指手勢：雙指向右上一頁、向左下一頁、向上返主頁；單指完全唔觸發；網頁最頂雙指向下拉刷新。捏合縮放自動取消手勢，選單可開關。
+- 保留還原上次網頁、三開五種版面、主頁捷徑、工作區、備份／還原、廣告過濾、黑暗模式、翻譯。冇影片小窗。
+
 ### v1.3 更新
 - 新增繁體中文／简体中文／English 三語介面（選單「🌐 語言」切換），桌面圖示名跟語言變：摺屏專用瀏覽器／折屏专用浏览器／Fold Browser（桌面名可能要等一陣先更新，個別啟動器位置可能重置）。
 - （v1.2）網頁最頂向下拉刷新：拉緊有提示，放手刷新嗰一頁；雙開／四開每頁各自刷新，可喺選單關閉。
@@ -26,14 +31,14 @@ A lightweight fullscreen Android browser for foldable phones, making the most of
 - **全屏瀏覽**：冇常駐工具列，每頁得一粒細半透明功能掣（可拖位置），撳先彈出選單，畫面用到盡。
 - **多開網頁**：單頁／左右雙開／上下雙開／四開，每頁有半透明頁碼標籤。
 - **摺疊適配**：跟視窗大小自動分辨外屏／內屏，唔綁特定型號；內屏多開時摺埋，外屏顯示第 1 頁，展開回復原本版面。
-- **手勢導航**：喺頁面左右拉等於上一頁／下一頁（可關閉）；網頁最頂向下拉刷新。
+- **雙指手勢**：雙指向右上一頁、向左下一頁、向上返主頁，單指唔會觸發；網頁最頂雙指向下拉刷新（可關閉）。
 - **廣告過濾**：內置廣告／追蹤域名攔截，可開關，顯示每頁已擋數量。擋唔到 100%，同網站同域名嘅廣告可能擋唔到。
 - **頁面黑暗模式**：逐個網站開關並記住，另有全部網站預設。
 - **一般瀏覽功能**：網址／搜尋、書籤、歷史、頁面總覽、頁內尋找、分享、桌面版模式、字體大小、無痕、JavaScript／圖片開關、搜尋引擎、自訂主頁、清除資料、下載、桌面捷徑、檔案上載、全屏影片、長撳連結選單。
 - **網頁翻譯**：繁／简／英／日／韓。填咗自架 LibreTranslate 伺服器會優先用頁內翻譯，內容只經你自己部伺服器；冇填會先彈窗講明先問同意，先用 Google 全頁翻譯（見下面私隱說明）。
 
 ### 安裝
-1. 去 [Releases](../../releases) 下載最新 `FoldBrowser-v1.3.apk`。
+1. 去 [Releases](../../releases) 下載最新 `FoldBrowser-v4.7.apk`。
 2. 開啟 APK，允許「安裝未知應用程式」後安裝。
 3. 之後新版直接覆蓋安裝，唔使刪舊版，書籤同設定會保留。
 
@@ -48,6 +53,9 @@ A lightweight fullscreen Android browser for foldable phones, making the most of
 
 ## 简体中文
 
+### v4.7 更新
+- 界面改用雾蓝清新浅色设计，并新增双指手势：双指向右上一页、向左下一页、向上回主页，单指完全不触发；网页最顶双指向下拉刷新，捏合缩放自动取消手势，菜单可开关。
+
 ### v1.3 更新
 - 新增繁體中文／简体中文／English 三语界面（菜单「🌐 语言」切换），桌面图标名随语言变：摺屏專用瀏覽器／折屏专用浏览器／Fold Browser（桌面名可能需要稍等才更新，个别启动器位置可能重置）。
 - （v1.2）网页最顶向下拉刷新：拉动时有提示，松手刷新该页；双开／四开每页各自刷新，可在菜单关闭。
@@ -58,14 +66,14 @@ A lightweight fullscreen Android browser for foldable phones, making the most of
 - **全屏浏览**：无常驻工具栏，每页只有一颗小半透明功能按钮（可拖动位置），点按才弹出菜单，画面用尽。
 - **多开网页**：单页／左右双开／上下双开／四开，每页有半透明页码标签。
 - **折叠适配**：按窗口大小自动分辨外屏／内屏，不绑特定型号；内屏多开时折起，外屏显示第 1 页，展开恢复原版面。
-- **手势导航**：在页面左右拉等于上一页／下一页（可关闭）；网页最顶向下拉刷新。
+- **双指手势**：双指向右上一页、向左下一页、向上回主页，单指不会触发；网页最顶双指向下拉刷新（可关闭）。
 - **广告过滤**：内置广告／追踪域名拦截，可开关，显示每页已拦截数量。无法拦截 100%，与网站同域名的广告可能拦不到。
 - **页面黑暗模式**：逐个网站开关并记住，另有全部网站预设。
 - **一般浏览功能**：网址／搜索、书签、历史、页面总览、页内查找、分享、桌面版模式、字体大小、无痕、JavaScript／图片开关、搜索引擎、自定义主页、清除数据、下载、桌面快捷方式、文件上传、全屏视频、长按链接菜单。
 - **网页翻译**：繁／简／英／日／韩。填写自架 LibreTranslate 服务器会优先用页内翻译，内容只经你自己的服务器；未填写会先弹窗说明并征求同意，才用 Google 全页翻译（见下方隐私说明）。
 
 ### 安装
-1. 到 [Releases](../../releases) 下载最新 `FoldBrowser-v1.3.apk`。
+1. 到 [Releases](../../releases) 下载最新 `FoldBrowser-v4.7.apk`。
 2. 打开 APK，允许「安装未知应用」后安装。
 3. 以后新版直接覆盖安装，无需删除旧版，书签和设置会保留。
 
@@ -79,6 +87,9 @@ A lightweight fullscreen Android browser for foldable phones, making the most of
 ---
 
 ## English
+
+### What's new in v4.7
+- Mist-blue light interface and two-finger navigation: two fingers right for back, left for forward, up for home; a single finger never triggers it. Two-finger pull down at the top of a page refreshes, pinch zoom cancels the gesture, and it can be turned off in the menu.
 
 ### What's new in v1.3
 - Pull-to-refresh at the top of a page, with pull/release indicators; each pane refreshes independently in split and quad views. Can be turned off in the menu.
@@ -96,7 +107,7 @@ A lightweight fullscreen Android browser for foldable phones, making the most of
 - **Web page translation**: Traditional/Simplified Chinese, English, Japanese, Korean. If you set your own LibreTranslate server, in-page translation uses it first and content only passes through your server; otherwise the app explains and asks for consent before using Google full-page translation (see privacy note below).
 
 ### Install
-1. Download the latest `FoldBrowser-v1.3.apk` from [Releases](../../releases).
+1. Download the latest `FoldBrowser-v4.7.apk` from [Releases](../../releases).
 2. Open the APK and allow "Install unknown apps".
 3. Future versions install over the old one; bookmarks and settings are kept.
 
