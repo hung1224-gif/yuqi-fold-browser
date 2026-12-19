@@ -92,7 +92,6 @@ A lightweight fullscreen Android browser for foldable phones, making the most of
 - Mist-blue light interface and two-finger navigation: two fingers right for back, left for forward, up for home; a single finger never triggers it. Two-finger pull down at the top of a page refreshes, pinch zoom cancels the gesture, and it can be turned off in the menu.
 
 ### What's new in v1.3
-- **Gesture navigation**: swipe right for back, left for forward, down to refresh (can be disabled).
 - Pull-to-refresh at the top of a page, with pull/release indicators; each pane refreshes independently in split and quad views. Can be turned off in the menu.
 - New "❤️ Support the author" section: voluntary donation via Alipay HK / WeChat Pay. Not a purchase, no perks, no locked features.
 - (v1.1) Renamed to Fold Browser, new icon, support for all foldable phones, per-site page dark mode, improved translation flow.
